@@ -1,0 +1,13 @@
+.linked_in_form_container {
+  display: flex; 
+  align-items: center;
+}
+
+.url_input {
+  min-width: 20rem;
+  margin: 1rem;
+}
+
+.generate_button {
+  margin: 1rem;
+}
